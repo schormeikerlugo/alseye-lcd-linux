@@ -15,7 +15,7 @@ cooler no está soportado por `liquidctl` ni por otras herramientas existentes.
 ## Qué hace
 
 Un pequeño daemon lee la temperatura del CPU desde `hwmon` (soporta AMD y Intel) y
-la envía cada 2 segundos a la pantalla del cooler mediante su interfaz HID. Se instala
+la envía cada 1 segundo a la pantalla del cooler mediante su interfaz HID. Se instala
 como servicio `systemd` que arranca automáticamente con el sistema.
 
 - Sin dependencias externas (solo Python 3 de la librería estándar).
@@ -58,7 +58,7 @@ sudo journalctl -u alseye-lcd -f     # ver temperatura en vivo
 Edita `/etc/alseye-lcd.conf` y reinicia el servicio:
 
 ```ini
-interval=2.0     # segundos entre actualizaciones
+interval=1.0     # segundos entre actualizaciones
 sensor=auto      # auto, o una ruta a /sys/class/hwmon/hwmonN/tempN_input
 ```
 

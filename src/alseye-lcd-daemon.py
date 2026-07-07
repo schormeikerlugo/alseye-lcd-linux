@@ -28,7 +28,7 @@ REPORT_LEN = 64
 CONF_PATH = "/etc/alseye-lcd.conf"
 
 DEFAULTS = {
-    "interval": 2.0,
+    "interval": 1.0,
     "sensor": "auto",
 }
 
