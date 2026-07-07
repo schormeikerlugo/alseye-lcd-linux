@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editores
+*.swp
+*~
+.vscode/
+.idea/
+.directory
+
+# Artefactos temporales de analisis (no distribuir)
+*.pcap
+*.exe
+*.dll
+usbmon_raw.txt
+wine_*.txt
+bem_*.txt

@@ -1,0 +1,21 @@
+[Unit]
+Description=ALSEYE LCD - temperatura del CPU en la pantalla del cooler
+Documentation=https://github.com/
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/alseye-lcd/alseye-lcd-daemon.py
+Restart=on-failure
+RestartSec=5
+# Endurecimiento
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ProtectControlGroups=true
+ProtectKernelModules=true
+RestrictNamespaces=true
+
+[Install]
+WantedBy=multi-user.target

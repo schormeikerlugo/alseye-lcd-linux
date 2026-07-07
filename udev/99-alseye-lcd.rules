@@ -1,0 +1,4 @@
+# ALSEYE LCD - pantalla de temperatura del cooler (modulo HID vendor-defined)
+# VID:PID 5131:2007. Da acceso rw al grupo del sistema y marca uaccess.
+KERNEL=="hidraw*", ATTRS{idVendor}=="5131", ATTRS{idProduct}=="2007", MODE="0660", GROUP="ALSEYE_GROUP", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTRS{idVendor}=="5131", ATTRS{idProduct}=="2007", MODE="0660", GROUP="ALSEYE_GROUP", TAG+="uaccess"
